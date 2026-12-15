@@ -24,8 +24,8 @@ interface DemoLogin {
 
 // Seeded by the development migration, so anyone trying the app can sign in.
 const DEMO_LOGINS: DemoLogin[] = [
-  { id: "maya", name: "Maya Okafor", show: "The Slow Kitchen", email: "maya@episodeloom.dev", password: "podcast123" },
-  { id: "theo", name: "Theo Lindqvist", show: "Signal & Noise", email: "theo@episodeloom.dev", password: "podcast123" },
+  { id: "maya", name: "Maya Okafor", show: "The Slow Kitchen", email: "maya@example.com", password: "podcast123" },
+  { id: "theo", name: "Theo Lindqvist", show: "Signal & Noise", email: "theo@example.com", password: "podcast123" },
 ];
 
 function onSubmit(form: SigninForm) {

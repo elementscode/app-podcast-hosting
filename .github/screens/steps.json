@@ -1,24 +1,59 @@
 {
-  "base": "http://localhost:4116",
-  "out": "/Users/cmather/elements/projects/demos/_shots/podcast-hosting",
-  "debugPort": 9416,
+  "base": "http://localhost:4000",
+  "out": ".github/screens",
   "steps": [
-    { "goto": "/signin" },
-    { "type": "input[name=email]", "text": "maya@episodeloom.dev" },
-    { "type": "input[name=password]", "text": "podcast123" },
-    { "click": "button[type=submit]" },
-    { "wait": 1500 },
-    { "goto": "/dashboard" },
-    { "wait": 1500 },
-    { "shot": "dashboard" },
-    { "goto": "/shows/the-slow-kitchen" },
-    { "wait": 1500 },
-    { "shot": "show" },
-    { "goto": "/shows/the-slow-kitchen/1" },
-    { "wait": 1500 },
-    { "shot": "episode" },
-    { "goto": "/" },
-    { "wait": 1500 },
-    { "shot": "shows" }
+    {
+      "goto": "/signin"
+    },
+    {
+      "type": "input[name=email]",
+      "text": "maya@example.com"
+    },
+    {
+      "type": "input[name=password]",
+      "text": "podcast123"
+    },
+    {
+      "click": "button[type=submit]"
+    },
+    {
+      "wait": 1500
+    },
+    {
+      "goto": "/dashboard"
+    },
+    {
+      "wait": 1500
+    },
+    {
+      "shot": "dashboard"
+    },
+    {
+      "goto": "/shows/the-slow-kitchen"
+    },
+    {
+      "wait": 1500
+    },
+    {
+      "shot": "show"
+    },
+    {
+      "goto": "/shows/the-slow-kitchen/1"
+    },
+    {
+      "wait": 1500
+    },
+    {
+      "shot": "episode"
+    },
+    {
+      "goto": "/"
+    },
+    {
+      "wait": 1500
+    },
+    {
+      "shot": "shows"
+    }
   ]
 }
