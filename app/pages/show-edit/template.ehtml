@@ -88,7 +88,7 @@ function onSubmit(state: EditorState, showId: string) {
   private state: EditorState = initialState(show, defaultAuthor),
 )>
   <head>
-    <title>{show ? `Edit ${show.title}` : "New show"} · episodeloom</title>
+    <title>{show ? `Edit ${show.title}` : "New show"} · Podcast Hosting</title>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

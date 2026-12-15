@@ -48,7 +48,7 @@ function onUseDemo(form: SigninForm, login: DemoLogin) {
   private form: SigninForm = { email: "", password: "", error: "" },
 )>
   <head>
-    <title>Sign in · episodeloom</title>
+    <title>Sign in · Podcast Hosting</title>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

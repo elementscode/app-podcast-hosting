@@ -14,10 +14,10 @@ function onSignout() {
       <div class={["page-shell", width, "row", "site-header-inner"]}>
         <a href="/" class="site-brand row">
           <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
-            <rect width="24" height="24" rx="6" fill="currentColor"/>
-            <path d="M7 15.5v-7M10.3 18v-12M13.7 16v-8M17 13.5v-3" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+            <rect width="24" height="24" rx="4.5" fill="currentColor"/>
+            <path d="M9.5 6.6 L15.1 12 L9.5 17.4" stroke="#fff" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
           </svg>
-          episodeloom
+          Podcast Hosting
         </a>
 
         <nav class="cluster site-nav">
@@ -34,7 +34,7 @@ function onSignout() {
     </main>
 
     <footer class="site-footer">
-      <div class={["page-shell", width]}>episodeloom · podcast hosting with an open RSS feed for every show</div>
+      <div class={["page-shell", width]}>Podcast Hosting · podcast hosting with an open RSS feed for every show</div>
     </footer>
   </div>
 </Layout>

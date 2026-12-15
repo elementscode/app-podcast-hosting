@@ -27,7 +27,7 @@ function onSubmit(state: SignupState) {
   private state: SignupState = { form: { name: "", email: "", password: "" }, error: "" },
 )>
   <head>
-    <title>Create an account · episodeloom</title>
+    <title>Create an account · Podcast Hosting</title>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

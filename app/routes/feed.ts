@@ -101,7 +101,7 @@ export function renderFeed(origin: string, show: Show, episodes: Episode[], owne
     <itunes:explicit>${show.explicit ? "true" : "false"}</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <lastBuildDate>${built.toUTCString()}</lastBuildDate>
-    <generator>episodeloom</generator>${episodes.map((e) => itemXml(origin, show, e, image)).join("")}
+    <generator>Podcast Hosting</generator>${episodes.map((e) => itemXml(origin, show, e, image)).join("")}
   </channel>
 </rss>
 `;

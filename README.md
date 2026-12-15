@@ -1,89 +1,32 @@
-![Podcast hosting with an RSS feed, built by Claude Code on Elements: the public page for The Slow Kitchen, with its cover art, subscribe links, RSS feed url and the episode list.](https://elements.dev/demos/01a0f402-15b7-7df5-9113-ec79d4c3f787/poster?v=173588b542a3)
+![Podcast Hosting: A podcaster's download totals and a chart of downloads per day, above the list of their shows and episodes.](.github/podcast-hosting.png)
 
-# Build your own podcast hosting app
+# Podcast Hosting
 
-This repo is a finished podcast hosting app, built by Claude Code on Elements. One command runs your own copy. Use the app as it is, or ask Claude Code for the changes you want.
+An open source podcast hosting app for podcasters, with shows and episodes, audio and cover uploads, an RSS feed for every show and a dashboard of downloads. Use the podcast hosting app as it is, or ask an AI agent such as Claude Code for each change your podcast needs.
 
-Shows with cover art, episodes with audio and markdown notes, an RSS feed for podcast apps, public player pages, and live download counts. The [demo page](https://elements.dev/demos/01a0f402-15b7-7df5-9113-ec79d4c3f787) has the prompt that built this app. The source is MIT licensed.
+**[Run the podcast hosting app on your machine](https://elements.dev/apps/podcast-hosting)**
 
-## Run it on your machine
+The app's code is open source and MIT licensed. You pay for the Elements tooling, and a free trial gets you started. Need help? Write to hello@elements.dev.
 
-Use a terminal or VS Code. Both end with your own copy of this app running.
+## Features
 
-### Terminal
+- **Shows.** A podcaster creates a show with a title, description, category and cover art. Each show gets a public page with its episode list.
+- **Episodes.** Upload an audio file for each episode and write its show notes in markdown. The episode page has a player and the rendered notes.
+- **RSS feed.** Every show has an RSS feed that Apple Podcasts, Overcast, Pocket Casts and other podcast apps subscribe to. The show page has a button that copies the feed address.
+- **Scheduled episodes.** Publish an episode now, or pick a date and time. The episode stays off the public page and the feed until then.
+- **Download counts.** Each download of an episode's audio is counted. The dashboard shows downloads today, over seven days and over thirty days, with a chart per day.
+- **Podcaster accounts.** A person signs up, signs in and manages only their own shows and episodes.
 
-Paste this into a terminal. It installs Elements, creates your copy of this app and starts it.
+## Elements
 
-macOS and Linux:
+You continue building the podcast hosting app with your own AI agent and the Elements tooling.
 
-```bash
-curl -fsSL "https://elements.dev/install?create=episodeloom&scaffold=demo-episodeloom" | sh
-```
+Elements is a build server, full stack framework, Postgres database and deployment, engineered as one system. This podcast hosting app is built with these parts of Elements:
 
-Windows, in PowerShell:
+- **Live tables.** The dashboard totals and the download chart change on the podcaster's open dashboard as downloads arrive.
+- **Sign-in and sessions.** Podcaster accounts, and the check that each person edits only their own shows.
+- **File uploads.** Cover images and episode audio are uploaded with the show and episode forms.
+- **RPC functions.** The browser calls server functions directly to save shows and episodes.
+- **Migrations.** SQL files define the tables and the sample shows, and the build applies each file.
 
-```powershell
-irm "https://elements.dev/install.ps1?create=episodeloom&scaffold=demo-episodeloom" | iex
-```
-
-If Elements is already installed:
-
-```bash
-elements create episodeloom -scaffold=elementscode/demo-episodeloom
-cd episodeloom
-elements start
-```
-
-### VS Code
-
-**1. Install Elements.** In VS Code, choose Terminal › New Terminal from the menu, paste the command for your system and press Enter.
-
-macOS and Linux:
-
-```bash
-curl -fsSL https://elements.dev/install | sh
-```
-
-Windows:
-
-```powershell
-irm https://elements.dev/install.ps1 | iex
-```
-
-**2. Create your copy of this app.** Still in VS Code, open the command palette (Shift+Command+P on a Mac, Ctrl+Shift+P on Windows and Linux), type `new app`, select **Elements: New App** and press Enter. Paste this into the name box and press Enter:
-
-```text
-episodeloom -scaffold=elementscode/demo-episodeloom
-```
-
-Your copy of this app opens in VS Code with a terminal and Claude Code on the left.
-
-**3. Start your app.** Paste this into that VS Code terminal and press Enter:
-
-```bash
-elements start
-```
-
-Your app opens in VS Code's browser.
-
-The [getting started guide](https://elements.dev/start) shows each step with screenshots. Need help? Write to hello@elements.dev.
-
-## How it's built
-
-Episodeloom needed podcaster accounts, cover and audio uploads, an RSS feed per show, download counting from the audio url, and a dashboard that counts as people listen. Each of those is a part of Elements, so the agent spent its 21 minutes on podcasting itself.
-
-- **Live download counts.** Downloads per episode per day are a LiveTable, one view per podcaster. The audio url records each download in plain SQL and a database trigger broadcasts it, so the dashboard's numbers rise as people listen.
-
-- **Audio that counts listens.** The audio url answers the range requests podcast apps make and counts each listener once per episode per day, however many pieces of the file their app asks for.
-
-- **Cover and audio uploads.** The show and episode editors send cover art and audio as file fields to `@rpc` functions, which store them for the public pages and the feed.
-
-- **An RSS feed per show.** One route builds each show's feed with the tags podcast directories read. An episode scheduled for later joins the feed and the show page when its time comes.
-
-- **Sessions.** Podcasters sign up and sign in, and each editor checks that the show belongs to the signed-in podcaster.
-
-- **Data from SQL files.** Migrations define the schema and seed two podcasters, two shows with cover art, six short spoken episodes each, scheduled episodes and a month of download counts. The project server applied each one as soon as it was saved.
-
-## Why Elements
-
-Elements is an integrated full-stack app framework and a project server. The project server checks the agent's work as it builds: it type-checks the server and browser code, analyzes the program, applies migrations and runs the tests, then reports the results to the agent. A security mistake, such as calling a server-only function from the browser, is a compile error. The agent reads the report and fixes its own mistakes before it tells you a feature is done. The same checks run on every feature you ask for next.
+The build server checks the agent's work as the agent builds: it type checks the server and browser code, applies migrations and reports each error to the agent. A security mistake, such as calling a server-only function from the browser, is a compile error. The agent reads the report and fixes its own mistakes before it tells you a feature is done. The same checks run on every feature you ask for next.

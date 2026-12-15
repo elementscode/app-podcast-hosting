@@ -30,7 +30,7 @@ function formatDate(date: Date): string {
   private copied: { value: boolean } = { value: false },
 )>
   <head>
-    <title>{show.title} · episodeloom</title>
+    <title>{show.title} · Podcast Hosting</title>
     <meta name="description" content={notesSummary(show.description, 160)}>
     <link rel="icon" type="image/svg+xml" href={favicon} />
     <link rel="alternate" type="application/rss+xml" title={show.title} href={origin + feedUrl(show)}>

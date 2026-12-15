@@ -1,0 +1,82 @@
+{
+  "app": "episodeloom",
+  "slug": "podcast-hosting",
+  "name": "Podcast Hosting",
+  "kind": "podcast hosting app",
+  "lede": "An open source podcast hosting app for podcasters, with shows and episodes, audio and cover uploads, an RSS feed for every show and a dashboard of downloads. You customize the podcast hosting app with your AI agent as your podcast needs change.",
+  "features": [
+    {
+      "title": "Shows",
+      "text": "A podcaster creates a show with a title, description, category and cover art. Each show gets a public page with its episode list."
+    },
+    {
+      "title": "Episodes",
+      "text": "Upload an audio file for each episode and write its show notes in markdown. The episode page has a player and the rendered notes."
+    },
+    {
+      "title": "RSS feed",
+      "text": "Every show has an RSS feed that Apple Podcasts, Overcast, Pocket Casts and other podcast apps subscribe to. The show page has a button that copies the feed address."
+    },
+    {
+      "title": "Scheduled episodes",
+      "text": "Publish an episode now, or pick a date and time. The episode stays off the public page and the feed until then."
+    },
+    {
+      "title": "Download counts",
+      "text": "Each download of an episode's audio is counted. The dashboard shows downloads today, over seven days and over thirty days, with a chart per day."
+    },
+    {
+      "title": "Podcaster accounts",
+      "text": "A person signs up, signs in and manages only their own shows and episodes."
+    }
+  ],
+  "shots": [
+    {
+      "key": "dashboard",
+      "label": "Dashboard",
+      "text": "A podcaster's download totals and a chart of downloads per day, above the list of their shows and episodes."
+    },
+    {
+      "key": "show",
+      "label": "Show page",
+      "text": "A show's public page with its cover art, subscribe buttons, RSS feed address and episode list."
+    },
+    {
+      "key": "episode",
+      "label": "Episode page",
+      "text": "One episode with its audio player and its show notes."
+    },
+    {
+      "key": "shows",
+      "label": "All shows",
+      "text": "The home page, with every show on the site and a button for hosting a new podcast."
+    }
+  ],
+  "requests": [
+    "Add a transcript to each episode, and show it under the show notes.",
+    "Let listeners leave a rating and a short review on each show.",
+    "Email me a summary of last week's downloads every Monday."
+  ],
+  "parts": [
+    {
+      "title": "Live tables",
+      "text": "The dashboard totals and the download chart change on the podcaster's open dashboard as downloads arrive."
+    },
+    {
+      "title": "Sign-in and sessions",
+      "text": "Podcaster accounts, and the check that each person edits only their own shows."
+    },
+    {
+      "title": "File uploads",
+      "text": "Cover images and episode audio are uploaded with the show and episode forms."
+    },
+    {
+      "title": "RPC functions",
+      "text": "The browser calls server functions directly to save shows and episodes."
+    },
+    {
+      "title": "Migrations",
+      "text": "SQL files define the tables and the sample shows, and the build applies each file."
+    }
+  ]
+}
